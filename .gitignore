@@ -1,0 +1,7 @@
+out/
+*.log
+antigravity-build.bat
+preview/
+evidence/
+design.md
+*.class
